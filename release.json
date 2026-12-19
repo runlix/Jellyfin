@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/jellyfin",
   "version": "12.4",
-  "sha": "9bdb5973dfe91020131e6469101e8eb3951ac1f9",
-  "short_sha": "9bdb597",
-  "published_at": "2026-12-19T07:20:58Z",
+  "sha": "4451f73f66e1492f94cff694b441a332bba06597",
+  "short_sha": "4451f73",
+  "published_at": "2026-12-19T09:47:56Z",
   "manifests": [
     {
       "tag": "10.11.6-debug",
-      "digest": "sha256:5987f3882c51644587dfb26b23c7f6320f9dea589a75d396ddeb3a1964374593",
+      "digest": "sha256:64863fe5c999897591f2048f75e7591bc6d03746ac8275e576852397e7a062ca",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "10.11.6-stable",
-      "digest": "sha256:136590d1f6cc6fdf1f99b5f05b1a0a0148258169373394c55f7bb14f4785eb3e",
+      "digest": "sha256:6d4ab87fcd86eaa27292e77aae984bc37c61fa026d442caa56f48da8c6c63f85",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
